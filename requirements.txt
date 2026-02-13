@@ -1,0 +1,8 @@
+streamlit
+psycopg2-binary
+python-dotenv
+langchain
+langchain-google-genai
+pinecone
+sqlparse
+google-genai
